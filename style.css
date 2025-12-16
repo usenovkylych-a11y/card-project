@@ -1,0 +1,137 @@
+.container{
+margin: 0 auto;
+width: 1000px;
+display: grid;
+grid-template-columns: repeat(4,1fr);
+gap: 20px;
+}
+.card{
+    width: 250px;
+    height: 380px;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px black;
+    text-align: center;
+}
+.card img{
+    width: 220px;
+    height: 240px;
+    border-radius: 4px;
+}
+.card button{
+    width: 240px;
+    height: 40px;
+    background-color: green;
+    border-radius: 5px;
+    color:white;
+    border:none;
+    cursor: pointer;
+}
+.text{
+    display: flex;
+justify-content: space-between;
+
+}
+.card button:hover{
+background-color: rgb(18, 48, 11);
+}
+
+
+.container{
+    margin: 0 auto;
+    width: 1000px;
+}
+.card{
+    width: 250px;
+    height: 380px;
+    border-radius: 4px;
+    box-shadow: 0 4px 8px black;
+    text-align: center;
+}
+.card img{
+    width: 220px;
+    height: 240px;
+    border-radius: 4px;
+}
+.card button{
+    width: 240px;
+    height: 40px;
+    background-color: rgb(37, 182, 37);
+    border-radius: 5px;
+    color: aliceblue;
+    border:none;
+    cursor: pointer;
+}
+.text{
+    
+    justify-content: space-around;
+}
+.card button :hover{
+
+background-color: rgb(248, 99, 6);
+
+}
+.box{
+    width: 80px;
+    height: 80px;
+    background-color: gold;
+    position: sticky ;
+    bottom:20px ;
+    right: 20px;
+
+}
+
+
+@media(max-width: 600px) {
+    body{
+        width: 100%;
+    }
+    .container{
+     grid-template-columns: repeat(2,1fr);
+     width: 100%;
+    }
+
+    .card{
+        width: 170px;
+        height: 220px;
+    }
+
+    .card img{
+        width: 120px;
+        height: 130px;
+    }
+
+    .card button{
+        width: 160px;
+        height: 25px;
+    }
+}
+
+
+/* Planshet razmeri min. 600px jana max. 1024px */
+
+
+
+@media (min-width :600px ) and (max-width: 1024px){
+    body{
+        background-color: burlywood;
+    }
+
+    .card{
+        background-color: white;
+    }
+}
+
+/* Komputer razmeri min.1024px */
+
+@media (min-width:1024px) {
+    body{
+        background-color: #ccc;
+    }
+    .card{
+    background-color: white;
+}
+}
+
+
+
+
